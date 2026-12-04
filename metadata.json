@@ -1,0 +1,10 @@
+{
+  "name": "Think-to-Do AI",
+  "description": "Voice-to-action note taker for Indonesian professionals.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

@@ -1,0 +1,11 @@
+body {
+  background-color: #F4F1FA; /* Matches bg-background */
+  color: #332F3A; /* Matches text-foreground */
+  font-family: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: "Nunito", ui-sans-serif, system-ui, sans-serif;
+}
